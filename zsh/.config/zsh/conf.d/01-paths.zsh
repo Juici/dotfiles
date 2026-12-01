@@ -16,6 +16,7 @@ path=(
     "${HOME}/.cargo/bin"
     "${^gopath[@]}/bin"
     "${ZPFX}/bin"
+    "${PNPM_HOME}/bin"
     /usr/local/{,s}bin
     /usr/{,s}bin
     /{,s}bin
