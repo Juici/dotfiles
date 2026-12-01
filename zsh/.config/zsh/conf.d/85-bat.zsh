@@ -5,7 +5,7 @@
 
 # Aliases [[[
 
-alias batp='bat --paging=always'
+alias batp='bat --paging=always --wrap=never'
 
 # ]]]
 
